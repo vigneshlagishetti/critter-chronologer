@@ -1,93 +1,112 @@
 
-<div align="center">
-	<h1>🐾 Critter Chronologer Project Starter 🐾</h1>
-	<p>
-		<img src="https://img.shields.io/badge/Spring%20Boot-3.3.5-brightgreen" alt="Spring Boot">
-		<img src="https://img.shields.io/badge/Java-17-blue" alt="Java 17">
-		<img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License">
-	</p>
-	<p><b>Software as a Service for scheduling pet care!</b></p>
-</div>
+
+<p align="center">
+	<img src="https://img.icons8.com/color/96/000000/dog.png" width="80" alt="Dog Icon"/>
+</p>
+
+<h1 align="center">🐾 <span style="color:#4CAF50">Critter Chronologer Project Starter</span> 🐾</h1>
+
+<p align="center">
+	<img src="https://img.shields.io/badge/Spring%20Boot-3.3.5-brightgreen" alt="Spring Boot">
+	<img src="https://img.shields.io/badge/Java-17-blue" alt="Java 17">
+	<img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License">
+	<br>
+	<b>✨ Software as a Service for scheduling pet care! ✨</b>
+</p>
+
+<p align="center">
+	<img src="https://img.icons8.com/color/48/000000/cat-footprint.png" width="32"/>
+	<img src="https://img.icons8.com/color/48/000000/dog-footprint.png" width="32"/>
+	<img src="https://img.icons8.com/color/48/000000/pet-commands-train.png" width="32"/>
+	<img src="https://img.icons8.com/color/48/000000/pet-commands-stay.png" width="32"/>
+	<img src="https://img.icons8.com/color/48/000000/pet-commands-walk.png" width="32"/>
+</p>
 
 ---
+
 
 ## 📑 Table of Contents
 
-1. [Project Overview](#project-overview)
-2. [Folder Structure](#folder-structure)
-3. [Getting Started](#getting-started)
-4. [Installation](#installation)
-5. [Testing](#testing)
-6. [Postman](#postman)
-7. [Built With](#built-with)
-8. [License](#license)
+1. [🎯 Project Overview](#-project-overview)
+2. [🗂️ Folder Structure](#-folder-structure)
+3. [🚀 Getting Started](#getting-started)
+4. [💻 Installation](#installation)
+5. [🧪 Testing](#testing)
+6. [📬 Postman](#postman)
+7. [🛠️ Built With](#built-with)
+8. [📝 License](#license)
 
 ---
 
-## 📝 Project Overview
+
+## 🎯 Project Overview
 
 Critter Chronologer a Software as a Service application that provides a scheduling interface for a small business that takes care of animals. This Spring Boot project will allow users to create pets, owners, and employees, and then schedule events for employees to provide services for pets.
 
 
 
-## 📁 Folder Structure
+
+## 🗂️ Folder Structure
+
 
 <details>
-<summary><b>Click to expand full structure</b></summary>
+<summary><b>🐾 Click to expand full structure</b></summary>
 
 ```text
-starter/
-└── critter/
-	├── pom.xml
-	└── src/
-		├── main/
-		│   ├── java/
-		│   │   └── com/
-		│   │       └── udacity/
-		│   │           └── jdnd/
-		│   │               └── course3/
-		│   │                   └── critter/
-		│   │                       ├── CritterApplication.java
-		│   │                       ├── CritterController.java
-		│   │                       ├── pet/
-		│   │                       │   ├── Pet.java
-		│   │                       │   ├── PetController.java
-		│   │                       │   ├── PetDTO.java
-		│   │                       │   ├── PetRepository.java
-		│   │                       │   ├── PetService.java
-		│   │                       │   └── PetType.java
-		│   │                       ├── schedule/
-		│   │                       │   ├── Schedule.java
-		│   │                       │   ├── ScheduleController.java
-		│   │                       │   ├── ScheduleDTO.java
-		│   │                       │   ├── ScheduleRepository.java
-		│   │                       │   └── ScheduleService.java
-		│   │                       └── user/
-		│   │                           ├── Customer.java
-		│   │                           ├── CustomerDTO.java
-		│   │                           ├── CustomerRepository.java
-		│   │                           ├── Employee.java
-		│   │                           ├── EmployeeDTO.java
-		│   │                           ├── EmployeeRepository.java
-		│   │                           ├── EmployeeRequestDTO.java
-		│   │                           ├── EmployeeSkill.java
-		│   │                           ├── UserController.java
-		│   │                           └── UserService.java
-		│   └── resources/
-		│       ├── application.properties
-		│       └── Udacity.postman_collection.json
-		└── test/
-			├── java/
-			│   └── com/
-			│       └── udacity/
-			│           └── jdnd/
-			│               └── course3/
-			│                   └── critter/
-			│                       └── CritterFunctionalTest.java
-			└── resources/
-				└── application.properties
+📦 starter
+└── 🐶 critter
+	├── 📄 pom.xml
+	└── 📂 src
+		├── 📂 main
+		│   ├── 📂 java
+		│   │   └── 📂 com
+		│   │       └── 📂 udacity
+		│   │           └── 📂 jdnd
+		│   │               └── 📂 course3
+		│   │                   └── 📂 critter
+		│   │                       ├── 📝 CritterApplication.java
+		│   │                       ├── 📝 CritterController.java
+		│   │                       ├── 📂 pet
+		│   │                       │   ├── 📝 Pet.java
+		│   │                       │   ├── 📝 PetController.java
+		│   │                       │   ├── 📝 PetDTO.java
+		│   │                       │   ├── 📝 PetRepository.java
+		│   │                       │   ├── 📝 PetService.java
+		│   │                       │   └── 📝 PetType.java
+		│   │                       ├── 📂 schedule
+		│   │                       │   ├── 📝 Schedule.java
+		│   │                       │   ├── 📝 ScheduleController.java
+		│   │                       │   ├── 📝 ScheduleDTO.java
+		│   │                       │   ├── 📝 ScheduleRepository.java
+		│   │                       │   └── 📝 ScheduleService.java
+		│   │                       └── 📂 user
+		│   │                           ├── 📝 Customer.java
+		│   │                           ├── 📝 CustomerDTO.java
+		│   │                           ├── 📝 CustomerRepository.java
+		│   │                           ├── 📝 Employee.java
+		│   │                           ├── 📝 EmployeeDTO.java
+		│   │                           ├── 📝 EmployeeRepository.java
+		│   │                           ├── 📝 EmployeeRequestDTO.java
+		│   │                           ├── 📝 EmployeeSkill.java
+		│   │                           ├── 📝 UserController.java
+		│   │                           └── 📝 UserService.java
+		│   └── 📂 resources
+		│       ├── ⚙️ application.properties
+		│       └── 📄 Udacity.postman_collection.json
+		└── 📂 test
+			├── 📂 java
+			│   └── 📂 com
+			│       └── 📂 udacity
+			│           └── 📂 jdnd
+			│               └── 📂 course3
+			│                   └── 📂 critter
+			│                       └── 🧪 CritterFunctionalTest.java
+			└── 📂 resources
+				└── ⚙️ application.properties
 ```
 </details>
+
+---
 
 ---
 
