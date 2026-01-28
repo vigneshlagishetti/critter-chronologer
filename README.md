@@ -1,64 +1,95 @@
-# Critter Chronologer Project Starter
+
+<div align="center">
+	<h1>🐾 Critter Chronologer Project Starter 🐾</h1>
+	<p>
+		<img src="https://img.shields.io/badge/Spring%20Boot-3.3.5-brightgreen" alt="Spring Boot">
+		<img src="https://img.shields.io/badge/Java-17-blue" alt="Java 17">
+		<img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License">
+	</p>
+	<p><b>Software as a Service for scheduling pet care!</b></p>
+</div>
+
+---
+
+## 📑 Table of Contents
+
+1. [Project Overview](#project-overview)
+2. [Folder Structure](#folder-structure)
+3. [Getting Started](#getting-started)
+4. [Installation](#installation)
+5. [Testing](#testing)
+6. [Postman](#postman)
+7. [Built With](#built-with)
+8. [License](#license)
+
+---
+
+## 📝 Project Overview
 
 Critter Chronologer a Software as a Service application that provides a scheduling interface for a small business that takes care of animals. This Spring Boot project will allow users to create pets, owners, and employees, and then schedule events for employees to provide services for pets.
 
 
-## Project Folder Structure (Visual Reference)
 
-Use this as a checklist to create folders and files in IntelliJ or any IDE:
+## 📁 Folder Structure
 
-```
+<details>
+<summary><b>Click to expand full structure</b></summary>
+
+```text
 starter/
-starter/critter/
-starter/critter/pom.xml
-starter/critter/src/
-starter/critter/src/main/
-starter/critter/src/main/java/
-starter/critter/src/main/java/com/
-starter/critter/src/main/java/com/udacity/
-starter/critter/src/main/java/com/udacity/jdnd/
-starter/critter/src/main/java/com/udacity/jdnd/course3/
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/CritterApplication.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/CritterController.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/pet/
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/pet/Pet.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/pet/PetController.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/pet/PetDTO.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/pet/PetRepository.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/pet/PetService.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/pet/PetType.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/schedule/
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/schedule/Schedule.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/schedule/ScheduleController.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/schedule/ScheduleDTO.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/schedule/ScheduleRepository.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/schedule/ScheduleService.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/user/
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/user/Customer.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/user/CustomerDTO.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/user/CustomerRepository.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/user/Employee.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/user/EmployeeDTO.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/user/EmployeeRepository.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/user/EmployeeRequestDTO.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/user/EmployeeSkill.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/user/UserController.java
-starter/critter/src/main/java/com/udacity/jdnd/course3/critter/user/UserService.java
-starter/critter/src/main/resources/
-starter/critter/src/main/resources/application.properties
-starter/critter/src/main/resources/Udacity.postman_collection.json
-starter/critter/src/test/
-starter/critter/src/test/java/
-starter/critter/src/test/java/com/
-starter/critter/src/test/java/com/udacity/
-starter/critter/src/test/java/com/udacity/jdnd/
-starter/critter/src/test/java/com/udacity/jdnd/course3/
-starter/critter/src/test/java/com/udacity/jdnd/course3/critter/
-starter/critter/src/test/java/com/udacity/jdnd/course3/critter/CritterFunctionalTest.java
-starter/critter/src/test/resources/
-starter/critter/src/test/resources/application.properties
+└── critter/
+	├── pom.xml
+	└── src/
+		├── main/
+		│   ├── java/
+		│   │   └── com/
+		│   │       └── udacity/
+		│   │           └── jdnd/
+		│   │               └── course3/
+		│   │                   └── critter/
+		│   │                       ├── CritterApplication.java
+		│   │                       ├── CritterController.java
+		│   │                       ├── pet/
+		│   │                       │   ├── Pet.java
+		│   │                       │   ├── PetController.java
+		│   │                       │   ├── PetDTO.java
+		│   │                       │   ├── PetRepository.java
+		│   │                       │   ├── PetService.java
+		│   │                       │   └── PetType.java
+		│   │                       ├── schedule/
+		│   │                       │   ├── Schedule.java
+		│   │                       │   ├── ScheduleController.java
+		│   │                       │   ├── ScheduleDTO.java
+		│   │                       │   ├── ScheduleRepository.java
+		│   │                       │   └── ScheduleService.java
+		│   │                       └── user/
+		│   │                           ├── Customer.java
+		│   │                           ├── CustomerDTO.java
+		│   │                           ├── CustomerRepository.java
+		│   │                           ├── Employee.java
+		│   │                           ├── EmployeeDTO.java
+		│   │                           ├── EmployeeRepository.java
+		│   │                           ├── EmployeeRequestDTO.java
+		│   │                           ├── EmployeeSkill.java
+		│   │                           ├── UserController.java
+		│   │                           └── UserService.java
+		│   └── resources/
+		│       ├── application.properties
+		│       └── Udacity.postman_collection.json
+		└── test/
+			├── java/
+			│   └── com/
+			│       └── udacity/
+			│           └── jdnd/
+			│               └── course3/
+			│                   └── critter/
+			│                       └── CritterFunctionalTest.java
+			└── resources/
+				└── application.properties
 ```
+</details>
+
+---
 
 
 ## Getting Started
